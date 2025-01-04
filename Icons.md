@@ -13,6 +13,7 @@
 | `behance`       | behance.net                     |
 | `bilibili`      | bilibili.com                    |
 | `bitcoin`       | -                               |
+| `bluesky`       | -                               |
 | `buymeacoffee`  | buymeacoffee.com                |
 | `codepen`       | codepen.io                      |
 | `cryptohack`    | cryptohack.org                  |
