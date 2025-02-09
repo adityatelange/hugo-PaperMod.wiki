@@ -60,7 +60,6 @@
 | `peertube`      | -                               |
 | `pgp`           | -                               |
 | `phone`         | -                               |
-| `ploywork`      | ploywork.com                    |
 | `qq`            | qq.com                          |
 | `reddit`        | reddit.com                      |
 | `researchgate`  | researchgate.net                |
