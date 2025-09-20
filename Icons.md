@@ -62,6 +62,7 @@
 | `phone`         | -                               |
 | `qq`            | qq.com                          |
 | `reddit`        | reddit.com                      |
+| `rootme`        | root-me.org                     |
 | `researchgate`  | researchgate.net                |
 | `rss`           | -                               |
 | `serverfault`   | serverfault.com                 |
