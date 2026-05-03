@@ -20,7 +20,7 @@
 ## Getting Started 🚀
 
 1. Follow **[Hugo Docs's - Quick Start](https://gohugo.io/getting-started/quick-start/)** guide to install Hugo.
-   <br>(Make sure you install **Hugo >= v0.112.4**)
+   <br>(Make sure you install **Hugo >= v0.146.0**)
 
 2. Create a new Hugo site
    ```sh
