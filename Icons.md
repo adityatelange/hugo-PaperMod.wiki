@@ -58,7 +58,7 @@
 | `nuget`         | nuget.org                       |
 | `paypal`        | paypal.com                      |
 | `peertube`      | -                               |
-| `pgp`           | -                               |
+| `pgpkey`        | -                               |
 | `phone`         | -                               |
 | `qq`            | qq.com                          |
 | `reddit`        | reddit.com                      |
