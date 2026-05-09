@@ -191,7 +191,9 @@ You can go through few videos which are available on YouTube for getting to know
 
 > **Example Site Structure is present here**: [exampleSite](https://github.com/adityatelange/hugo-PaperMod/tree/exampleSite/)
 
-**Use appropriately**
+Default `hugo.yml` file is present in the root of your Hugo site. You can customize it as per your needs. Below is a sample `hugo.yml` file with all the available options and their default values.
+
+For Site Varabiles from Hugo, you can refer to [Hugo Docs's - Configuration](https://gohugo.io/getting-started/configuration/) page. These variables are not specific to PaperMod but are used by Hugo itself. These may update in future versions of Hugo, so it is recommended to refer to Hugo's documentation for the latest information.
 
 ```yml
 baseURL: "https://examplesite.com/"
